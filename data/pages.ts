@@ -329,7 +329,7 @@ export const team: Member[] = [
   {
     slug: "harshitha-mathi",
     name: "Harshitha Mathi",
-    role: "Full Stack Developer",
+    role: "Director & Project Manager",
     image: "/team/harshitha.png",
     short: "Crafting high-performance web experiences with a focus on clean, scalable code.",
     about:
@@ -366,7 +366,7 @@ export const team: Member[] = [
   {
     slug: "bharath-yalla",
     name: "Bharath Yalla",
-    role: "AI/ML Engineer",
+    role: "Director",
     image: "/team/bharath.png",
     short: "Developing AI-powered solutions that automate and enhance business workflows.",
     about:
