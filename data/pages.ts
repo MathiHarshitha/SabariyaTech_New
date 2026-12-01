@@ -340,6 +340,31 @@ export const team: Member[] = [
     linkedin: "https://www.linkedin.com/in/harshithamathi/",
   },
   {
+    slug: "bharath-yalla",
+    name: "Bharath Yalla",
+    role: "Director",
+    image: "/team/bharath.png",
+    short: "Developing AI-powered solutions that automate and enhance business workflows.",
+    about:
+      "Developing AI-powered solutions that automate and enhance business workflows. Bharath builds intelligent automation systems and AI-integrated applications, designing ML solutions that reduce manual effort and deliver measurable value to clients.",
+    tags: ["Deep Learning", "RAG", "MLOps"],
+    skills: ["Python", "Machine Learning", "Deep Learning", "AI Automation", "RAG Systems", "OpenAI API", "Vector Databases", "FastAPI", "Docker", "MLOps"],
+    accent: "orange",
+  },
+  {
+    slug: "sai-kiran-avusula",
+    name: "Sai Kiran Avusula",
+    role: "Project Consultant",
+    image: "/team/Sai%20Kiran%20Avusula.png",
+    short: "Project Consultant at SabariyaTech.",
+    about:
+      "Sai Kiran Avusula is a Project Consultant at SabariyaTech. Connect with him on LinkedIn for further professional details.",
+    tags: ["Project Consulting"],
+    skills: ["Project Consulting" ,  "Process Improvement", "Communication Skills", "Team Collaboration", "Problem Solving"],
+    accent: "indigo",
+    linkedin: "https://www.linkedin.com/in/sai-kiran-avusula-096655290/",
+  },
+  {
     slug: "jogi-naidu-surla",
     name: "Jogi Naidu Surla",
     role: "Data Scientist",
@@ -363,18 +388,7 @@ export const team: Member[] = [
     skills: ["Python", "TensorFlow", "PyTorch", "LLMs", "NLP", "Computer Vision", "Deep Learning", "AI Agents", "LangChain", "Model Deployment"],
     accent: "indigo",
   },
-  {
-    slug: "bharath-yalla",
-    name: "Bharath Yalla",
-    role: "Director",
-    image: "/team/bharath.png",
-    short: "Developing AI-powered solutions that automate and enhance business workflows.",
-    about:
-      "Developing AI-powered solutions that automate and enhance business workflows. Bharath builds intelligent automation systems and AI-integrated applications, designing ML solutions that reduce manual effort and deliver measurable value to clients.",
-    tags: ["Deep Learning", "RAG", "MLOps"],
-    skills: ["Python", "Machine Learning", "Deep Learning", "AI Automation", "RAG Systems", "OpenAI API", "Vector Databases", "FastAPI", "Docker", "MLOps"],
-    accent: "orange",
-  },
+  
   {
     slug: "umamahesh",
     name: "UmaMahesh",
@@ -399,19 +413,7 @@ export const team: Member[] = [
     skills: ["Video Editing", "Adobe Premiere Pro", "After Effects", "Motion Graphics", "Color Grading", "Sound Design", "Reels & Shorts", "Brand Videos", "Storytelling", "DaVinci Resolve"],
     accent: "blue",
   },
-  {
-    slug: "sai-kiran-avusula",
-    name: "Sai Kiran Avusula",
-    role: "Project Consultant",
-    image: "/team/Sai%20Kiran%20Avusula.png",
-    short: "Project Consultant at SabariyaTech.",
-    about:
-      "Sai Kiran Avusula is a Project Consultant at SabariyaTech. Connect with him on LinkedIn for further professional details.",
-    tags: ["Project Consulting"],
-    skills: ["Project Consulting" ,  "Process Improvement", "Communication Skills", "Team Collaboration", "Problem Solving"],
-    accent: "indigo",
-    linkedin: "https://www.linkedin.com/in/sai-kiran-avusula-096655290/",
-  },
+  
 ];
 
 /* ---------------------------------------------------------
