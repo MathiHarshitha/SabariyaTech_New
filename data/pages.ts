@@ -316,7 +316,7 @@ export const team: Member[] = [
   {
     slug: "posibabu-yalla",
     name: "Posibabu Yalla",
-    role: "Founder",
+    role: "Founder & CEO",
     image: "/team/Posibabu_Yalla.jpeg",
     short: "Founder of SabariyaTech — driving the technical vision and architecture behind every product we build.",
     about:
